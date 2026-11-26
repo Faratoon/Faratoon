@@ -23,6 +23,17 @@ Most of my projects are for the Somali-speaking audience: AI literacy in Somali,
 
 ---
 
+## Watch & read
+
+I teach AI and tech in Somali — free, from the basics up.
+
+<p>
+  <a href="https://www.youtube.com/channel/UC7OY_kBXf3Xr8aDZoc6tXZQ"><img alt="YouTube — ISBAR AI Af-Soomaali" src="https://img.shields.io/badge/YouTube-ISBAR%20AI%20Af--Soomaali-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://somalilibrary.substack.com"><img alt="Substack — Somali Library" src="https://img.shields.io/badge/Substack-Somali%20Library-FF6719?style=for-the-badge&logo=substack&logoColor=white"></a>
+</p>
+
+---
+
 ## Featured projects
 
 | Project | What it does | Stack |
