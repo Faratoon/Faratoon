@@ -35,7 +35,7 @@
 3. **[Somali-AI-Academy](https://github.com/Faratoon/Somali-AI-Academy)**
    - *Purpose:* Somali AI institute: 40 lessons, Telegram bot, Course Agents, FAQ, auto schedule.
    - *Used for:* Casharro AI ah oo si otomaatig ah loo qeybiyo.
-5. **[jadwalka-koorsada](https://github.com/Faratoon/jadwalka-koorsada)** — [Website](https://jadwalka-koorsada.vercel.app)
+4. **[jadwalka-koorsada](https://github.com/Faratoon/jadwalka-koorsada)** — [Website](https://jadwalka-koorsada.vercel.app)
    - *Purpose:* No-code automation bots (WhatsApp, Telegram, Messenger, Instagram) for business.
    - *Used for:* Ganacsiyada oo is-xiriira macaamiisha code la'aan.
 
@@ -44,7 +44,7 @@
 1. **[Abjad](https://github.com/Faratoon/Abjad)** — [Live](https://faratoon.github.io/Abjad/)
    - *Purpose:* Arabic learning PWA (English + Somali): 7 units, 58 cards, offline, no account.
    - *Used for:* Barashada alifbaytada iyo Carabiga.
-4. **[isbar-si-ai](https://github.com/Faratoon/isbar-si-ai)**
+2. **[isbar-si-ai](https://github.com/Faratoon/isbar-si-ai)**
    - *Purpose:* Somali-language AI chatbots & courses website.
    - *Used for:* Barashada iyo isticmaalka chatbots.
 ## 🛡️ Privacy & Security
