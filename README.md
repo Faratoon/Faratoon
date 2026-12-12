@@ -1,14 +1,18 @@
-<div align="center">
+﻿<div align="center">
 
-# 👋 Faratoon — Open-Source for the Somali Community
-### Barnaamijyo furan oo loogu adeegayo ummadda Soomaaliyeed
+![Faratoon banner](assets/banner.svg)
 
-AI · Telegram Bots · Privacy · Education · Tools
+### 🚀 Try the live projects / Isku day hadda
 
-[![GitHub](https://img.shields.io/badge/GitHub-Faratoon-181717?logo=github)](https://github.com/Faratoon)
+[![Iga Tuur](https://img.shields.io/badge/🛡️_Iga_Tuur-Open-2563eb?style=for-the-badge)](https://iga-tuur.vercel.app)
+[![Baahiyebot](https://img.shields.io/badge/🤖_Baahiyebot-Start-229ED9?style=for-the-badge&logo=telegram)](https://t.me/Baahiyebot)
+[![Baadhis Buug](https://img.shields.io/badge/📚_Baadhis_Buug-Start-229ED9?style=for-the-badge&logo=telegram)](https://t.me/baadhisbuugbot)
+[![Abjad](https://img.shields.io/badge/🔤_Abjad-Learn-16a34a?style=for-the-badge)](https://faratoon.github.io/Abjad/)
+
+[![Follow](https://img.shields.io/github/followers/Faratoon?label=Follow%20%40Faratoon&style=social)](https://github.com/Faratoon)
+[![Repos](https://img.shields.io/badge/⭐_Star_the_repos-github.com/Faratoon-181717?style=flat&logo=github)](https://github.com/Faratoon?tab=repositories)
 
 </div>
-
 ---
 
 ## 📚 Contents / Tusmada
@@ -98,3 +102,4 @@ AI · Telegram Bots · Privacy · Education · Tools
 ⭐ Star the repos you like · Fadlan star ka dhig kuwa kuu fiican · PRs welcome 🤝
 
 </div>
+
